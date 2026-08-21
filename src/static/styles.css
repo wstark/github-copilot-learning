@@ -59,19 +59,117 @@ section h3 {
 
 .activity-card {
   margin-bottom: 15px;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  padding: 18px 16px;
+  border: 1px solid #dfe7ff;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.08);
 }
 
 .activity-card h4 {
   margin-bottom: 10px;
-  color: #0066cc;
+  color: #1a237e;
+  font-size: 1.2rem;
 }
 
 .activity-card p {
   margin-bottom: 8px;
+  color: #37474f;
+}
+
+.participants-panel {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: #eef3ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 10px;
+}
+
+.participants-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #3949ab;
+}
+
+.participants-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.participant-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #dfe9ff;
+  border: 1px solid #bfd3ff;
+  color: #1d4ed8;
+  font-size: 0.83rem;
+  line-height: 1.4;
+}
+
+.participant-email {
+  white-space: nowrap;
+}
+
+.participant-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(29, 78, 216, 0.12);
+  color: #1d4ed8;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.participant-remove:hover {
+  background: rgba(29, 78, 216, 0.22);
+}
+
+.participant-hidden {
+  display: none;
+}
+
+.participants-list.expanded .participant-hidden {
+  display: inline-flex;
+}
+
+.participants-toggle {
+  border: 1px solid #c7d2fe;
+  background: #ffffff;
+  color: #3749c5;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.participants-toggle:hover {
+  background: #eef3ff;
+}
+
+.participants-empty {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+  font-style: italic;
 }
 
 .form-group {
